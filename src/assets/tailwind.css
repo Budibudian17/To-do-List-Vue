@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--brand-teal: #14b8a6;
+	--brand-purple: #8b5cf6;
+}
+
+html, body, #app { height: 100%; }
